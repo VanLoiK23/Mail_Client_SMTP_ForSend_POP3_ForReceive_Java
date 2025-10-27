@@ -1,0 +1,1 @@
+{"senderId":"peter@gmail.com","receiverId":"huy@gmail.com","subject":"Hello","content":"Xin chào bạn lâu rồi không gặp ??","type":"text","timestamp":"2025-10-13T17:43:54.8911045"}

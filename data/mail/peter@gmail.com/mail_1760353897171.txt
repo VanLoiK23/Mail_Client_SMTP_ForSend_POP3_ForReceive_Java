@@ -1,0 +1,1 @@
+{"senderId":"huy@gmail.com","receiverId":"peter@gmail.com","subject":"Dự định đi chơi tối thứ 6","content":"Xin chào peter, về tối thứ 6 bạn có rãnh không ? Hãy đến tham gia cùng chúng tôi dự sự kiện âm nhạc thương niên tại công viên. Hi vọng sẽ gặp được bạn","type":"text","timestamp":"2025-10-13T18:11:37.1688759"}

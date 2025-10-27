@@ -1,0 +1,1 @@
+{"senderId":"huy@gmail.com","receiverId":"peter@gmail.com","subject":"Hello peter","content":"Chao peter, dao nay khoe ko chu minh van khoe ?:))","type":"text","timestamp":"2025-10-13T19:09:56.4578442"}

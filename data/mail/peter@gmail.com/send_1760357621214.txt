@@ -1,0 +1,1 @@
+{"senderId":"peter@gmail.com","receiverId":"vule@gmail.com","subject":"hello","content":"Hello, how are you? You fine ???","type":"text","timestamp":"2025-10-13T19:13:41.2116399"}

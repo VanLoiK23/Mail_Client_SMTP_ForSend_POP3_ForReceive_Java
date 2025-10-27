@@ -1,0 +1,1 @@
+{"senderId":"huy@gmail.com","receiverId":"peter@gmail.com","subject":"hello ","content":"khoe ko vay ??","type":"text","timestamp":"2025-10-13T19:11:43.9651801"}

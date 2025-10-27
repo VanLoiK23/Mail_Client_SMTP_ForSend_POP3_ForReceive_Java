@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane fx:id="rootPane" prefHeight="503.0" prefWidth="350.0" style="-fx-background-radius: 40; -fx-background-color: transparent;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.MainController">
+
+    <children>
+        <VBox fx:id="sideMenu" alignment="CENTER" prefHeight="503.0" prefWidth="70.0" style="-fx-background-color: gray; -fx-spacing: 30px; -fx-view-order: 1;" visible="false">
+            <children>
+                <Label onMouseClicked="#receive" style="-fx-padding:10; -fx-font-size:18;" text="💌" textFill="#ff00bf">
+               <font>
+                  <Font size="18.0" />
+               </font></Label>
+                <Label onMouseClicked="#logout" style="-fx-padding:10; -fx-font-size:18;" text="🚪" textFill="RED">
+               <font>
+                  <Font size="18.0" />
+               </font></Label>
+            </children>
+        </VBox>
+
+        <AnchorPane prefHeight="503.0" prefWidth="350.0" style="-fx-view-order: 2;">
+            <children>
+                <Text fx:id="greetText" layoutX="72.0" layoutY="34.0" text="Xin chào phuc@gmail.com">
+                    <font>
+                        <Font name="Great Vibes Regular" size="21.0" />
+                    </font>
+                </Text>
+            <ScrollPane fx:id="scrollPane" layoutY="52.0" prefHeight="406.0" prefWidth="350.0" style="-fx-view-order: 2;">
+               <content>
+                  <VBox fx:id="vBoxInScroll" prefHeight="404.0" prefWidth="344.0" style="-fx-background-color: #EEEEEE; -fx-padding: 5px; -fx-spacing: 15px;" />
+               </content>
+            </ScrollPane>
+            <StackPane layoutX="297.0" layoutY="468.0" onMouseClicked="#sendEmail" prefHeight="27.0" prefWidth="38.0" style="-fx-background-color: gray; -fx-background-radius: 50%;">
+               <children>
+                  <FontAwesomeIcon glyphName="SEND" />
+               </children>
+            </StackPane>
+            </children>
+        </AnchorPane>
+      <StackPane onMouseClicked="#toggleMenu" prefHeight="27.0" prefWidth="30.0" style="-fx-cursor: hand; -fx-view-order: 0;">
+         <children>
+            <FontAwesomeIcon glyphName="BARS" />
+         </children>
+      </StackPane>
+    </children>
+</AnchorPane>
